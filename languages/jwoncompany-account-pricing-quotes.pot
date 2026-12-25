@@ -1,0 +1,427 @@
+# Copyright (C) 2026 JWON Company
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-17T21:13:13+00:00\n"
+"Project-Id-Version: Jwoncompany Account Pricing and Quote Requests for WooCommerce 0.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jwoncompany-account-pricing-quotes\n"
+"X-Domain: jwoncompany-account-pricing-quotes\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: jwoncompany-account-pricing-quotes.php:3
+#: jwoncompany-account-pricing-quotes.php:1314
+msgid "Jwoncompany Account Pricing and Quote Requests for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: jwoncompany-account-pricing-quotes.php:4
+msgid "Per-account discount pricing and product quote requests for small B2B WooCommerce stores. No tracking; notification emails use your site's own mail setup."
+msgstr ""
+
+#. Author of the plugin
+#: jwoncompany-account-pricing-quotes.php:6
+msgid "JWON Company"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:288
+msgid "Price on request"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:406
+msgid "Product variation"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:466
+msgid "Please enter your name."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:469
+msgid "Your name or email is too long."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:472
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:475
+msgid "Please enter a quantity between 1 and 100,000."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:478
+msgid "Your message is too long (5,000 characters maximum)."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:490
+msgid "The selected product could not be found."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:509
+msgid "Your request could not be saved. Please try again."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:533
+#: jwoncompany-account-pricing-quotes.php:1358
+msgid "General request"
+msgstr ""
+
+#. translators: %s: product type label
+#: jwoncompany-account-pricing-quotes.php:541
+#: jwoncompany-account-pricing-quotes.php:959
+#, php-format
+msgid "Product type: %s"
+msgstr ""
+
+#. translators: 1: site name, 2: request ID
+#: jwoncompany-account-pricing-quotes.php:544
+#, php-format
+msgid "[%1$s] New quote request #%2$d"
+msgstr ""
+
+#. translators: 1: product, 2: product type line (may be empty), 3: name, 4: email, 5: quantity, 6: message
+#: jwoncompany-account-pricing-quotes.php:547
+#, php-format
+msgid ""
+"Product: %1$s\n"
+"%2$sName: %3$s\n"
+"Email: %4$s\n"
+"Quantity: %5$d\n"
+"\n"
+"%6$s"
+msgstr ""
+
+#. translators: 1: site name, 2: request ID
+#: jwoncompany-account-pricing-quotes.php:558
+#, php-format
+msgid "[%1$s] Your quote request #%2$d was received"
+msgstr ""
+
+#. translators: 1: name, 2: product, 3: quantity
+#: jwoncompany-account-pricing-quotes.php:561
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you. We received your quote request for %2$s (quantity %3$d) and will reply by email."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:582
+msgid "Your session expired. Please reload the page and try again."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:586
+msgid "Your request could not be sent."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:593
+msgid "Please wait a moment before sending another request."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:611
+#: jwoncompany-account-pricing-quotes.php:615
+msgid "Please select a variation."
+msgstr ""
+
+#. translators: %d: request ID
+#: jwoncompany-account-pricing-quotes.php:672
+#, php-format
+msgid "Quote request #%d received. We will reply by email."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:677
+msgid "* Required fields"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:679
+#: jwoncompany-account-pricing-quotes.php:931
+#: jwoncompany-account-pricing-quotes.php:1356
+msgid "Name"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:683
+#: jwoncompany-account-pricing-quotes.php:932
+#: jwoncompany-account-pricing-quotes.php:1206
+#: jwoncompany-account-pricing-quotes.php:1357
+msgid "Email"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:688
+msgid "Variation"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:690
+msgid "Select a variation"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:712
+#: jwoncompany-account-pricing-quotes.php:1361
+msgid "Quantity"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:716
+#: jwoncompany-account-pricing-quotes.php:934
+#: jwoncompany-account-pricing-quotes.php:1362
+msgid "Message"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:720
+msgid "Leave this field empty"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:724
+#: jwoncompany-account-pricing-quotes.php:758
+msgid "Request a quote"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:777
+#: jwoncompany-account-pricing-quotes.php:778
+#: jwoncompany-account-pricing-quotes.php:1247
+msgid "Jwoncompany Account Pricing and Quotes"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:787
+#: jwoncompany-account-pricing-quotes.php:1176
+msgid "Account discounts"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:788
+msgid "Discounts"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:795
+#: jwoncompany-account-pricing-quotes.php:995
+msgid "Jwoncompany Account Pricing and Quotes Settings"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:796
+msgid "Settings"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:834
+#: jwoncompany-account-pricing-quotes.php:1056
+#: jwoncompany-account-pricing-quotes.php:1110
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:878
+#: jwoncompany-account-pricing-quotes.php:990
+#: jwoncompany-account-pricing-quotes.php:1130
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:899
+msgid "New"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:900
+msgid "Replied"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:901
+msgid "Closed"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:908
+msgid "Quote requests"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:910
+msgid "Status updated."
+msgstr ""
+
+msgid "Status could not be updated. Please try again."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:913
+msgid "Showing the most recent 100 quote requests. Older requests are not shown here; use the status filter to narrow the list."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:917
+#: jwoncompany-account-pricing-quotes.php:935
+#: jwoncompany-account-pricing-quotes.php:971
+#: jwoncompany-account-pricing-quotes.php:1363
+msgid "Status"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:919
+msgid "All"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:924
+msgid "Filter"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:928
+msgid "ID"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:929
+#: jwoncompany-account-pricing-quotes.php:1364
+msgid "Date"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:930
+#: jwoncompany-account-pricing-quotes.php:1358
+msgid "Product"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:933
+msgid "Qty"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:939
+msgid "No quote requests yet."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:951
+msgid "General"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:976
+#: jwoncompany-account-pricing-quotes.php:1197
+msgid "Save"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1000
+msgid "Quote button position"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1003
+msgid "Before add-to-cart form"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1004
+msgid "After add-to-cart form"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1005
+msgid "After product summary"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1010
+msgid "Notification email"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1015
+msgid "Leave empty to use the site admin email."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1019
+msgid "Quote-only mode"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1021
+msgid "Hide prices and disable purchasing (customers request a quote instead)"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1024
+msgid "Uninstall"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1026
+msgid "Delete quote requests and settings when the plugin is uninstalled (default: keep them)"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1031
+msgid "Per-account discounts: use the Discounts screen under Jwoncompany Account Pricing and Quotes, or edit a user profile and set \"Jwoncompany Account Pricing and Quotes discount (%)\". Guests and users without a discount always see the regular price."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1065
+#: jwoncompany-account-pricing-quotes.php:1097
+msgid "No account found for that user ID or email address."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1068
+#: jwoncompany-account-pricing-quotes.php:1072
+#: jwoncompany-account-pricing-quotes.php:1098
+msgid "Discount must be a number between 0 and 90."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1100
+msgid "The discount could not be saved."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1177
+msgid "Enter a user ID or email address and a discount percentage (0-90) for this site. 0 removes the discount. Guests and accounts without a discount always see the regular price."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1181
+msgid "Saved."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1187
+msgid "User ID or email"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1192
+#: jwoncompany-account-pricing-quotes.php:1207
+#: jwoncompany-account-pricing-quotes.php:1250
+#: jwoncompany-account-pricing-quotes.php:1378
+msgid "Jwoncompany Account Pricing and Quotes discount (%)"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1199
+msgid "Current discounts"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1201
+msgid "Showing the first 200 discounted accounts. More accounts have discounts on this site; use the form above to view or change a specific account."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1205
+msgid "Account"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1211
+msgid "No account discounts yet."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1254
+msgid "0-90. Applied to every product and variation price for this account only, except external/affiliate products, which are sold on another site. 0 means regular prices."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1311
+msgid "When you submit a quote request on this site, we store your name, email address, the requested quantity, your message, the product you asked about, your account ID if you were logged in, and the date of the request in this site's database. A copy of the request is emailed to the store administrator and to you through this site's email system, which may route mail through a mail service the store has configured (for example an SMTP service). Apart from that email, this plugin does not send your data to any external service."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1312
+msgid "If the store sets a per-account discount for you, the discount percentage is stored on your user account. To limit spam, a short-lived rate-limit entry stores a salted hash of your IP address; the address itself is not stored."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1313
+msgid "Quote requests are kept as business records until they are removed through a WordPress personal-data erasure request, or by uninstalling the plugin with its delete-data option enabled; the stored discount percentage is removed the same way, or when the store sets it back to 0. Quote requests (including any you submitted while logged in, even if you entered a different email address) and the discount percentage are included in WordPress personal-data export and erasure requests."
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1322
+#: jwoncompany-account-pricing-quotes.php:1353
+#: jwoncompany-account-pricing-quotes.php:1375
+#: jwoncompany-account-pricing-quotes.php:1393
+msgid "Jwoncompany Account Pricing and Quotes quote requests"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1359
+msgid "Product ID"
+msgstr ""
+
+#: jwoncompany-account-pricing-quotes.php:1360
+msgid "Account ID"
+msgstr ""
+
+msgid "The email notification for quote request #%d could not be sent. The request is saved; please check your site email settings."
+msgstr ""
+
+#. translators: %%d: number of earlier requests whose email failed
+msgid "Email notifications for %d earlier quote requests also could not be sent."
+msgstr ""
+
+msgid "Quote requests could not be read from the database, so this export may be incomplete. Please try again later."
+msgstr ""
+
+msgid "Quote requests could not be loaded from the database. Please try again later."
+msgstr ""

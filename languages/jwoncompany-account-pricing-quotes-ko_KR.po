@@ -1,0 +1,434 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko_KR\n"
+"Language-Team: Korean\n"
+"Last-Translator: JWON Company\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-17T19:14:30+00:00\n"
+"POT-Creation-Date: 2026-12-17T03:25:06+00:00\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Project-Id-Version: Jwoncompany Account Pricing and Quote Requests for WooCommerce 0.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jwoncompany-account-pricing-quotes\n"
+"X-Domain: jwoncompany-account-pricing-quotes\n"
+
+#. Plugin Name of the plugin
+#: jwoncompany-account-pricing-quotes.php:3
+#: jwoncompany-account-pricing-quotes.php:1305
+msgid "Jwoncompany Account Pricing and Quote Requests for WooCommerce"
+msgstr "Jwoncompany Account Pricing and Quote Requests for WooCommerce"
+
+#. Description of the plugin
+#: jwoncompany-account-pricing-quotes.php:4
+msgid "Per-account discount pricing and product quote requests for small B2B WooCommerce stores. No tracking; notification emails use your site's own mail setup."
+msgstr "소규모 B2B WooCommerce 스토어를 위한 계정별 할인 가격과 상품 견적 요청 기능입니다. 추적은 없으며, 알림 이메일은 사이트 자체 메일 설정을 사용합니다."
+
+#. Author of the plugin
+#: jwoncompany-account-pricing-quotes.php:6
+msgid "JWON Company"
+msgstr "JWON Company"
+
+#: jwoncompany-account-pricing-quotes.php:288
+msgid "Price on request"
+msgstr "가격 문의"
+
+#: jwoncompany-account-pricing-quotes.php:406
+msgid "Product variation"
+msgstr "상품 옵션"
+
+#: jwoncompany-account-pricing-quotes.php:466
+msgid "Please enter your name."
+msgstr "이름을 입력해 주세요."
+
+#: jwoncompany-account-pricing-quotes.php:469
+msgid "Your name or email is too long."
+msgstr "이름 또는 이메일이 너무 깁니다."
+
+#: jwoncompany-account-pricing-quotes.php:472
+msgid "Please enter a valid email address."
+msgstr "올바른 이메일 주소를 입력해 주세요."
+
+#: jwoncompany-account-pricing-quotes.php:475
+msgid "Please enter a quantity between 1 and 100,000."
+msgstr "수량은 1에서 100,000 사이로 입력해 주세요."
+
+#: jwoncompany-account-pricing-quotes.php:478
+msgid "Your message is too long (5,000 characters maximum)."
+msgstr "메시지가 너무 깁니다(최대 5,000자)."
+
+#: jwoncompany-account-pricing-quotes.php:490
+msgid "The selected product could not be found."
+msgstr "선택한 상품을 찾을 수 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:509
+msgid "Your request could not be saved. Please try again."
+msgstr "요청을 저장하지 못했습니다. 다시 시도해 주세요."
+
+#: jwoncompany-account-pricing-quotes.php:533
+#: jwoncompany-account-pricing-quotes.php:1349
+msgid "General request"
+msgstr "일반 문의"
+
+#. translators: %s: product type label
+#: jwoncompany-account-pricing-quotes.php:541
+#: jwoncompany-account-pricing-quotes.php:950
+#, php-format
+msgid "Product type: %s"
+msgstr "상품 유형: %s"
+
+#. translators: 1: site name, 2: request ID
+#: jwoncompany-account-pricing-quotes.php:544
+#, php-format
+msgid "[%1$s] New quote request #%2$d"
+msgstr "[%1$s] 새 견적 요청 #%2$d"
+
+#. translators: 1: product, 2: product type line (may be empty), 3: name, 4: email, 5: quantity, 6: message
+#: jwoncompany-account-pricing-quotes.php:547
+#, php-format
+msgid ""
+"Product: %1$s\n"
+"%2$sName: %3$s\n"
+"Email: %4$s\n"
+"Quantity: %5$d\n"
+"\n"
+"%6$s"
+msgstr ""
+"상품: %1$s\n"
+"%2$s이름: %3$s\n"
+"이메일: %4$s\n"
+"수량: %5$d\n"
+"\n"
+"%6$s"
+
+#. translators: 1: site name, 2: request ID
+#: jwoncompany-account-pricing-quotes.php:558
+#, php-format
+msgid "[%1$s] Your quote request #%2$d was received"
+msgstr "[%1$s] 견적 요청 #%2$d이(가) 접수되었습니다"
+
+#. translators: 1: name, 2: product, 3: quantity
+#: jwoncompany-account-pricing-quotes.php:561
+#, php-format
+msgid ""
+"Hello %1$s,\n"
+"\n"
+"Thank you. We received your quote request for %2$s (quantity %3$d) and will reply by email."
+msgstr ""
+"%1$s님, 안녕하세요.\n"
+"\n"
+"감사합니다. %2$s(수량 %3$d)에 대한 견적 요청이 접수되었으며, 이메일로 답변드리겠습니다."
+
+#: jwoncompany-account-pricing-quotes.php:582
+msgid "Your session expired. Please reload the page and try again."
+msgstr "세션이 만료되었습니다. 페이지를 새로고침한 후 다시 시도해 주세요."
+
+#: jwoncompany-account-pricing-quotes.php:586
+msgid "Your request could not be sent."
+msgstr "요청을 보낼 수 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:593
+msgid "Please wait a moment before sending another request."
+msgstr "잠시 후 다시 요청해 주세요."
+
+#: jwoncompany-account-pricing-quotes.php:611
+#: jwoncompany-account-pricing-quotes.php:615
+msgid "Please select a variation."
+msgstr "옵션을 선택해 주세요."
+
+#. translators: %d: request ID
+#: jwoncompany-account-pricing-quotes.php:672
+#, php-format
+msgid "Quote request #%d received. We will reply by email."
+msgstr "견적 요청 #%d이(가) 접수되었습니다. 이메일로 답변드리겠습니다."
+
+#: jwoncompany-account-pricing-quotes.php:677
+msgid "* Required fields"
+msgstr "* 필수 입력 항목"
+
+#: jwoncompany-account-pricing-quotes.php:679
+#: jwoncompany-account-pricing-quotes.php:922
+#: jwoncompany-account-pricing-quotes.php:1347
+msgid "Name"
+msgstr "이름"
+
+#: jwoncompany-account-pricing-quotes.php:683
+#: jwoncompany-account-pricing-quotes.php:923
+#: jwoncompany-account-pricing-quotes.php:1197
+#: jwoncompany-account-pricing-quotes.php:1348
+msgid "Email"
+msgstr "이메일"
+
+#: jwoncompany-account-pricing-quotes.php:688
+msgid "Variation"
+msgstr "옵션"
+
+#: jwoncompany-account-pricing-quotes.php:690
+msgid "Select a variation"
+msgstr "옵션을 선택하세요"
+
+#: jwoncompany-account-pricing-quotes.php:712
+#: jwoncompany-account-pricing-quotes.php:1352
+msgid "Quantity"
+msgstr "수량"
+
+#: jwoncompany-account-pricing-quotes.php:716
+#: jwoncompany-account-pricing-quotes.php:925
+#: jwoncompany-account-pricing-quotes.php:1353
+msgid "Message"
+msgstr "메시지"
+
+#: jwoncompany-account-pricing-quotes.php:720
+msgid "Leave this field empty"
+msgstr "이 필드는 비워 두세요"
+
+#: jwoncompany-account-pricing-quotes.php:724
+#: jwoncompany-account-pricing-quotes.php:758
+msgid "Request a quote"
+msgstr "견적 요청"
+
+#: jwoncompany-account-pricing-quotes.php:777
+#: jwoncompany-account-pricing-quotes.php:778
+#: jwoncompany-account-pricing-quotes.php:1238
+msgid "Jwoncompany Account Pricing and Quotes"
+msgstr "Jwoncompany Account Pricing and Quotes"
+
+#: jwoncompany-account-pricing-quotes.php:787
+#: jwoncompany-account-pricing-quotes.php:1167
+msgid "Account discounts"
+msgstr "계정 할인"
+
+#: jwoncompany-account-pricing-quotes.php:788
+msgid "Discounts"
+msgstr "할인"
+
+#: jwoncompany-account-pricing-quotes.php:795
+#: jwoncompany-account-pricing-quotes.php:986
+msgid "Jwoncompany Account Pricing and Quotes Settings"
+msgstr "Jwoncompany Account Pricing and Quotes 설정"
+
+#: jwoncompany-account-pricing-quotes.php:796
+msgid "Settings"
+msgstr "설정"
+
+#: jwoncompany-account-pricing-quotes.php:834
+#: jwoncompany-account-pricing-quotes.php:1047
+#: jwoncompany-account-pricing-quotes.php:1101
+msgid "You do not have permission to do this."
+msgstr "이 작업을 수행할 권한이 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:878
+#: jwoncompany-account-pricing-quotes.php:981
+#: jwoncompany-account-pricing-quotes.php:1121
+msgid "You do not have permission to view this page."
+msgstr "이 페이지를 볼 권한이 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:893
+msgid "New"
+msgstr "신규"
+
+#: jwoncompany-account-pricing-quotes.php:894
+msgid "Replied"
+msgstr "답변 완료"
+
+#: jwoncompany-account-pricing-quotes.php:895
+msgid "Closed"
+msgstr "종료"
+
+#: jwoncompany-account-pricing-quotes.php:902
+msgid "Quote requests"
+msgstr "견적 요청"
+
+#: jwoncompany-account-pricing-quotes.php:904
+msgid "Status updated."
+msgstr "상태가 업데이트되었습니다."
+
+#: jwoncompany-account-pricing-quotes.php:908
+#: jwoncompany-account-pricing-quotes.php:926
+#: jwoncompany-account-pricing-quotes.php:962
+#: jwoncompany-account-pricing-quotes.php:1354
+msgid "Status"
+msgstr "상태"
+
+#: jwoncompany-account-pricing-quotes.php:910
+msgid "All"
+msgstr "전체"
+
+#: jwoncompany-account-pricing-quotes.php:915
+msgid "Filter"
+msgstr "필터"
+
+#: jwoncompany-account-pricing-quotes.php:919
+msgid "ID"
+msgstr "ID"
+
+#: jwoncompany-account-pricing-quotes.php:920
+#: jwoncompany-account-pricing-quotes.php:1355
+msgid "Date"
+msgstr "날짜"
+
+#: jwoncompany-account-pricing-quotes.php:921
+#: jwoncompany-account-pricing-quotes.php:1349
+msgid "Product"
+msgstr "상품"
+
+#: jwoncompany-account-pricing-quotes.php:924
+msgid "Qty"
+msgstr "수량"
+
+#: jwoncompany-account-pricing-quotes.php:930
+msgid "No quote requests yet."
+msgstr "아직 견적 요청이 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:942
+msgid "General"
+msgstr "일반"
+
+#: jwoncompany-account-pricing-quotes.php:967
+#: jwoncompany-account-pricing-quotes.php:1188
+msgid "Save"
+msgstr "저장"
+
+#: jwoncompany-account-pricing-quotes.php:991
+msgid "Quote button position"
+msgstr "견적 버튼 위치"
+
+#: jwoncompany-account-pricing-quotes.php:994
+msgid "Before add-to-cart form"
+msgstr "장바구니 담기 폼 앞"
+
+#: jwoncompany-account-pricing-quotes.php:995
+msgid "After add-to-cart form"
+msgstr "장바구니 담기 폼 뒤"
+
+#: jwoncompany-account-pricing-quotes.php:996
+msgid "After product summary"
+msgstr "상품 요약 뒤"
+
+#: jwoncompany-account-pricing-quotes.php:1001
+msgid "Notification email"
+msgstr "알림 이메일"
+
+#: jwoncompany-account-pricing-quotes.php:1006
+msgid "Leave empty to use the site admin email."
+msgstr "비워 두면 사이트 관리자 이메일을 사용합니다."
+
+#: jwoncompany-account-pricing-quotes.php:1010
+msgid "Quote-only mode"
+msgstr "견적 전용 모드"
+
+#: jwoncompany-account-pricing-quotes.php:1012
+msgid "Hide prices and disable purchasing (customers request a quote instead)"
+msgstr "가격을 숨기고 구매를 비활성화합니다(고객은 대신 견적을 요청합니다)"
+
+#: jwoncompany-account-pricing-quotes.php:1015
+msgid "Uninstall"
+msgstr "삭제"
+
+#: jwoncompany-account-pricing-quotes.php:1017
+msgid "Delete quote requests and settings when the plugin is uninstalled (default: keep them)"
+msgstr "플러그인 삭제 시 견적 요청과 설정도 삭제합니다(기본값: 유지)"
+
+#: jwoncompany-account-pricing-quotes.php:1022
+msgid "Per-account discounts: use the Discounts screen under Jwoncompany Account Pricing and Quotes, or edit a user profile and set \"Jwoncompany Account Pricing and Quotes discount (%)\". Guests and users without a discount always see the regular price."
+msgstr "계정별 할인: Jwoncompany Account Pricing and Quotes 아래 할인 화면을 사용하거나, 사용자 프로필을 편집해 \"Jwoncompany Account Pricing and Quotes 할인율(%)\"을 설정하세요. 비회원과 할인이 없는 사용자는 항상 정상 가격을 봅니다."
+
+#: jwoncompany-account-pricing-quotes.php:1056
+#: jwoncompany-account-pricing-quotes.php:1088
+msgid "No account found for that user ID or email address."
+msgstr "해당 사용자 ID 또는 이메일 주소의 계정을 찾을 수 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:1059
+#: jwoncompany-account-pricing-quotes.php:1063
+#: jwoncompany-account-pricing-quotes.php:1089
+msgid "Discount must be a number between 0 and 90."
+msgstr "할인율은 0~90 사이의 숫자여야 합니다."
+
+#: jwoncompany-account-pricing-quotes.php:1091
+msgid "The discount could not be saved."
+msgstr "할인율을 저장할 수 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:1168
+msgid "Enter a user ID or email address and a discount percentage (0-90) for this site. 0 removes the discount. Guests and accounts without a discount always see the regular price."
+msgstr "사용자 ID 또는 이메일 주소와 이 사이트에 적용할 할인율(0~90)을 입력하세요. 0을 입력하면 할인이 제거됩니다. 비회원과 할인이 없는 계정에는 항상 정상 가격이 표시됩니다."
+
+#: jwoncompany-account-pricing-quotes.php:1172
+msgid "Saved."
+msgstr "저장했습니다."
+
+#: jwoncompany-account-pricing-quotes.php:1178
+msgid "User ID or email"
+msgstr "사용자 ID 또는 이메일"
+
+#: jwoncompany-account-pricing-quotes.php:1183
+#: jwoncompany-account-pricing-quotes.php:1198
+#: jwoncompany-account-pricing-quotes.php:1241
+#: jwoncompany-account-pricing-quotes.php:1369
+msgid "Jwoncompany Account Pricing and Quotes discount (%)"
+msgstr "Jwoncompany Account Pricing and Quotes 할인율(%)"
+
+#: jwoncompany-account-pricing-quotes.php:1190
+msgid "Current discounts"
+msgstr "현재 할인"
+
+#: jwoncompany-account-pricing-quotes.php:1192
+msgid "Showing the first 200 discounted accounts. More accounts have discounts on this site; use the form above to view or change a specific account."
+msgstr "할인이 설정된 계정 중 처음 200개만 표시합니다. 이 사이트에는 할인 계정이 더 있습니다. 특정 계정을 보거나 변경하려면 위 양식을 사용하세요."
+
+#: jwoncompany-account-pricing-quotes.php:1196
+msgid "Account"
+msgstr "계정"
+
+#: jwoncompany-account-pricing-quotes.php:1202
+msgid "No account discounts yet."
+msgstr "아직 계정 할인이 없습니다."
+
+#: jwoncompany-account-pricing-quotes.php:1245
+msgid "0-90. Applied to every product and variation price for this account only, except external/affiliate products, which are sold on another site. 0 means regular prices."
+msgstr "0~90. 다른 사이트에서 판매되는 외부/제휴 상품을 제외한 모든 상품 및 옵션 가격에 이 계정에만 적용됩니다. 0이면 정상 가격입니다."
+
+#: jwoncompany-account-pricing-quotes.php:1302
+msgid "When you submit a quote request on this site, we store your name, email address, the requested quantity, your message, the product you asked about, your account ID if you were logged in, and the date of the request in this site's database. A copy of the request is emailed to the store administrator and to you through this site's email system, which may route mail through a mail service the store has configured (for example an SMTP service). Apart from that email, this plugin does not send your data to any external service."
+msgstr "이 사이트에서 견적 요청을 제출하면 이름, 이메일 주소, 요청 수량, 메시지, 문의한 상품, 로그인 상태였다면 계정 ID, 요청 날짜가 이 사이트의 데이터베이스에 저장됩니다. 요청 사본은 이 사이트의 이메일 시스템을 통해 스토어 관리자와 귀하에게 이메일로 발송되며, 스토어가 설정한 메일 서비스(예: SMTP 서비스)를 경유할 수 있습니다. 해당 이메일을 제외하고 이 플러그인은 귀하의 데이터를 어떤 외부 서비스에도 보내지 않습니다."
+
+#: jwoncompany-account-pricing-quotes.php:1303
+msgid "If the store sets a per-account discount for you, the discount percentage is stored on your user account. To limit spam, a short-lived rate-limit entry stores a salted hash of your IP address; the address itself is not stored."
+msgstr "스토어가 귀하에게 계정별 할인을 설정하면 할인율이 사용자 계정에 저장됩니다. 스팸 방지를 위해 단기간 유지되는 속도 제한 항목에 IP 주소의 솔트 해시가 저장되며, 주소 자체는 저장되지 않습니다."
+
+#: jwoncompany-account-pricing-quotes.php:1304
+msgid "Quote requests are kept as business records until they are removed through a WordPress personal-data erasure request, or by uninstalling the plugin with its delete-data option enabled; the stored discount percentage is removed the same way, or when the store sets it back to 0. Quote requests (including any you submitted while logged in, even if you entered a different email address) and the discount percentage are included in WordPress personal-data export and erasure requests."
+msgstr "견적 요청은 업무 기록으로 보관되며, WordPress 개인정보 삭제 요청을 통해 제거되거나 데이터 삭제 옵션을 켠 상태로 플러그인을 제거할 때 삭제됩니다. 저장된 할인율도 같은 방식으로, 또는 스토어가 0으로 되돌릴 때 제거됩니다. 견적 요청(로그인 상태에서 다른 이메일 주소를 입력해 제출한 건 포함)과 할인율은 WordPress 개인정보 내보내기 및 삭제 요청에 포함됩니다."
+
+#: jwoncompany-account-pricing-quotes.php:1313
+#: jwoncompany-account-pricing-quotes.php:1344
+#: jwoncompany-account-pricing-quotes.php:1366
+#: jwoncompany-account-pricing-quotes.php:1384
+msgid "Jwoncompany Account Pricing and Quotes quote requests"
+msgstr "Jwoncompany Account Pricing and Quotes 견적 요청"
+
+#: jwoncompany-account-pricing-quotes.php:1350
+msgid "Product ID"
+msgstr "상품 ID"
+
+#: jwoncompany-account-pricing-quotes.php:1351
+msgid "Account ID"
+msgstr "계정 ID"
+
+msgid "Showing the most recent 100 quote requests. Older requests are not shown here; use the status filter to narrow the list."
+msgstr "가장 최근 견적 요청 100건만 표시합니다. 이전 요청은 여기에 표시되지 않으니, 상태 필터로 목록을 좁혀 보세요."
+
+msgid "Status could not be updated. Please try again."
+msgstr "상태를 업데이트하지 못했습니다. 다시 시도해 주세요."
+
+msgid "The email notification for quote request #%d could not be sent. The request is saved; please check your site email settings."
+msgstr "견적 요청 #%d의 이메일 알림을 보내지 못했습니다. 요청은 저장되어 있으니 사이트 이메일 설정을 확인해 주세요."
+
+#. translators: %%d: number of earlier requests whose email failed
+msgid "Email notifications for %d earlier quote requests also could not be sent."
+msgstr "이전 견적 요청 %d건의 이메일 알림도 발송되지 못했습니다."
+
+msgid "Quote requests could not be read from the database, so this export may be incomplete. Please try again later."
+msgstr "데이터베이스에서 견적 요청을 읽지 못해 이 내보내기가 불완전할 수 있습니다. 나중에 다시 시도해 주세요."
+
+msgid "Quote requests could not be loaded from the database. Please try again later."
+msgstr "데이터베이스에서 견적 요청을 불러오지 못했습니다. 나중에 다시 시도해 주세요."
